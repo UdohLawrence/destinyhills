@@ -171,6 +171,20 @@ ol {
   border-color: var(--cream)
 }
 
+@media(max-width: 600px){
+  .btn {
+    display: block;
+    width: 100%;
+    max-width: 90%;
+    margin: 0 auto 6px auto;
+    text-align: center;
+    box-sizing: border-box;
+  }
+  .btn:last-child {
+    margin-bottom: 0;
+  }
+}
+
 button {
   font-family: inherit
 }
